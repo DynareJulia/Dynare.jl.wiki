@@ -51,7 +51,7 @@ This Wiki is for discussing design issues about DynareJulia
 
 Discussion of some of the algorithms used for solving the model and
 estimating its parameters can be found
-[[/papers/OUP_Julliard_DSGE_proof2.pdf | here]]
+[here](/papers/OUP_Julliard_DSGE_proof2.pdf)
 
 ## DYNARE-JULIA
 
