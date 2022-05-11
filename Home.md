@@ -46,7 +46,13 @@ This Wiki is for discussing design issues about DynareJulia
   - Estimation of models with zero lower bound
   - Support for heterogeneous agents models
   - Global solution
-  
+
+### Algorithms
+
+Discussion of some of the algorithms used for solving the model and
+estimating its parameters can be found
+[[/papers/OUP_Julliard_DSGE_proof2.pdf | here]]
+
 ## DYNARE-JULIA
 
 ### Rewriting Dynare
