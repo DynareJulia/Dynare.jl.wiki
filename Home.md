@@ -164,7 +164,7 @@ end
     Week, Day and Undated
   -  Each frequency is represented by an integer starting at some
     epoch (January 1st of year 1970)
-  - See also [TimeDataFrames](TimeDataFrames.md)
+  - See also [TimeDataFrames](./TimeDataFrames.md)
 ### FastLapackInterface.jl
   -  Pre-allocate workspace for some Lapack function
   -  LU decomposition and solution of linear systems
