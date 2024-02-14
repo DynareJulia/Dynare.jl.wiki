@@ -7,6 +7,7 @@ This Wiki is for discussing design issues about DynareJulia
 
 ### DynareJulia packages
   - Dynare.jl
+  - AxisArrayTables.jl
   - ExtendedDates.jl
   - FastLapackInterface.jl
   - GeneralizedSylvesterSolver.jl
@@ -15,7 +16,6 @@ This Wiki is for discussing design issues about DynareJulia
   - LinearRationalExpectations.jl
   - PolynomialMatrixEquations.jl
   - QuasiUpperTriangular.jl
-  - TimeDataFrame.jl
 
 ### Dynare.jl
   -  Deals with Dynare instructions
@@ -37,6 +37,7 @@ end
  ./<MODFILENAME>/model/json/modfile.json 
 ```
     that is written by the C++ preprocessor
+  - [Global approximation methods](GlobalApproximation)
 
 ### LinearRationalExpectations.jl
   -  Solves model of the form
