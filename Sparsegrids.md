@@ -1,7 +1,7 @@
 # Sparse grid approximation
  
 - Sparse grid approximation is implemented following Brumm and Scheidegger (2017) and Brumm, J., Krause, C., Schaab, A., Scheidegger, S. (2021)
-- Sparse grid approximation computation is triggered by DynareJulia function sparsegridapproximation (see [Tasmanian])
+- Sparse grid approximation computation is triggered by DynareJulia function sparsegridapproximation (see [Tasmanian](Tasmanian))
 - Sparse grid computations are done using Tasmanian library and the wrapper Tasmanian.jl 
 - Currently only local polynomial grids are used
 - The user can select different kind of grids via the following options provided by the `sparsegridapproximation` function:
