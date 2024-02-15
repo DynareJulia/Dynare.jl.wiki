@@ -18,9 +18,10 @@ This Wiki is for discussing design issues about DynareJulia
   - QuasiUpperTriangular.jl
 
 ### Dynare.jl
-  -  Deals with Dynare instructions
-  -  The preprocessor is the same executable as for Dynare
-    Matlab/Octave
+  - Deals with Dynare instructions
+  - The preprocessor is the same executable as for Dynare
+    Matlab/Octave. In Julia, the Dynare preprocessor is made available via the artifact `DynarePreprocessor_jll`
+  - We use [BuildDynarePreprocessor_jll](https://github.com/DynareJulia/BuildDynarePreprocessor_jll) repository to test the recipe and keep track of issues.  
   -  The state of computations is kept in ``context`` as structure
     of ``Context`` type
 ```
