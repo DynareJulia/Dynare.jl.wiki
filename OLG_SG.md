@@ -28,13 +28,13 @@ u'(c_{i,t}) = \beta \mathbb{E}_t u'(c_{i+1, t+1}r_{t+1})
 ## Model
 
 - First generation:
-  - $c_{1,t} + a_{1,t} = w_t
-  - \frac{1}{c_{1,t}} = \beta \mathbb{E}_t \frac{r_{t+1}{c_{2, t+1}})
-- Generations i = 2 to A-1:
-  - $c_{i,t} + a_{i,t} = r_{t+1} a_{i-1, t-1} 
-  - \frac{1}{c_{i,t}) = \beta \mathbb{E}_t \frac{r_{t+1}}{c_{i+1, t+1}})
+  - $c_{1,t} + a_{1,t} = w_t$
+  - $\frac{1}{c_{1,t}} = \beta \mathbb{E}_t \frac{r_{t+1}{c_{2, t+1}})$
+- Generations $i = 2$ to $A-1$:
+  - $c_{i,t} + a_{i,t} = r_{t+1} a_{i-1, t-1}$ 
+  - $\frac{1}{c_{i,t}) = \beta \mathbb{E}_t \frac{r_{t+1}}{c_{i+1, t+1}})$
 - Last generation:
-  - $c_{A,t} = r_{t+1} a_{A-1, t-1}
+  - $c_{A,t} = r_{t+1} a_{A-1, t-1}$
 - Firm:
   - $r_t = \eta_t \alpha k_{t-1}^{\alpha-1} - \delta_t k_{t-1}$
   - $w_t = \eta_t (\alpha - 1) k_{t-1}^{\alpha}$
