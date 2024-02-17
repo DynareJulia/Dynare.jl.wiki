@@ -8,4 +8,8 @@
   - `gridOrder`: order of the grid: 1 (linear), 2 (quadratic), 3 (cubic) (default: 1)
   - `gridRule`: see [Tasmanian manual](https://ornl.github.io/TASMANIAN/stable/group__SGEnumerates.html#gga145e27d5ae92acdd5f74149c6d4f2ca2a1c5c4c912fb7bfaa5571c1db7a17646f) (default: "localp")
   - only `gridOrder=1` and `gridRule="localp" have been tested. We need to test more options
+
+## Examples
+- [Krueger and Kobler OLG model](OLG_SG)
+
  
