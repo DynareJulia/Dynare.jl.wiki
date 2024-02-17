@@ -14,7 +14,7 @@ u'(c_{i,t}) = \beta \mathbb{E}_t u'(c_{i+1, t+1}r_{t+1})
 - Representative firm production: $y_t = \eta_tF(k_{t-1}, l_t)$
 - Wage rate: $w_t =\eta_t F_l(k_{t-1}, l_t)$
 - Net return on capital: $r_t = \eta_t F_k(k_{t-1}, l_t) - \delta_t k_{t-1}$
-- Market clearing: $k_t = \sum_{i=1}^A a_{i,t}$ and $l_t = \sum_{i=1}^A l_{i,t}$
+- Market clearing: $k_t = \sum^A_{i=1} a_{i,t}$ and $l_t = \sum_{i=1}^A l_{i,t}$
 
 
 ## Specification
