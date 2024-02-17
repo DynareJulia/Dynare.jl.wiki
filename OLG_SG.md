@@ -9,7 +9,7 @@
 ```math
 u'(c_{i,t}) = \beta \mathbb{E}_t u'(c_{i+1, t+1}r_{t+1})
 ```
-- Agent budget constraint: $$c_{i, t} + a_{i, t} = r_t a_{i-1, t-1} + w_t l{i, t}
+- Agent budget constraint: $c_{i, t} + a_{i, t} = r_t a_{i-1, t-1} + w_t l{i, t}$
 - Agents die with zero wealth: $$a_{A, t} = 0$$
 - Representative firm production: $$y_t = \eta_tF(k_{t-1}, l_t)$$
 - Wage rate: $$w_t =\eta_t F_l(k_{t-1}, l_t)$$
