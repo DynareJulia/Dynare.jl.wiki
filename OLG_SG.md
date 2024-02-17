@@ -10,39 +10,39 @@
 u'(c_{i,t}) = \beta \mathbb{E}_t u'(c_{i+1, t+1}r_{t+1})
 ```
 - Agent budget constraint: $c_{i, t} + a_{i, t} = r_t a_{i-1, t-1} + w_t l{i, t}$
-- Agents die with zero wealth: $$a_{A, t} = 0$$
-- Representative firm production: $$y_t = \eta_tF(k_{t-1}, l_t)$$
-- Wage rate: $$w_t =\eta_t F_l(k_{t-1}, l_t)$$
-- Net return on capital: $$r_t = \eta_t F_k(k_{t-1}, l_t) - \delta_t k_{t-1}$$
-- Market clearing: $$k_t = \sum_{i=1}^A a_{i,t}$$ and $$l_t = \sum_{i=1}^A l_{i,t}$$
+- Agents die with zero wealth: $a_{A, t} = 0$
+- Representative firm production: $y_t = \eta_tF(k_{t-1}, l_t)$
+- Wage rate: $w_t =\eta_t F_l(k_{t-1}, l_t)$
+- Net return on capital: $r_t = \eta_t F_k(k_{t-1}, l_t) - \delta_t k_{t-1}$
+- Market clearing: $k_t = \sum_{i=1}^A a_{i,t}$ and $l_t = \sum_{i=1}^A l_{i,t}$
 
 
 ## Specification
-- $$u(c_t) = log(c_t)$$
-- $$F(k_{t-1}, l_t) = k_{t-1}^\alpha l_t^ {(1-\alpha)}$$
-- $$l_{1,t} = 1$$, $$l_{i, t} = 0 $$ for $$2 \le i \le A$$
+- $u(c_t) = log(c_t)$
+- $F(k_{t-1}, l_t) = k_{t-1}^\alpha l_t^ {(1-\alpha)}$
+- $l_{1,t} = 1$, $l_{i, t} = 0 $ for $2 \le i \le A$
 
 ## Calibration
 
 ## Model
 
 - First generation:
-  - $$c_{1,t} + a_{1,t} = w_t
+  - $c_{1,t} + a_{1,t} = w_t
   - \frac{1}{c_{1,t}} = \beta \mathbb{E}_t \frac{r_{t+1}{c_{2, t+1}})
 - Generations i = 2 to A-1:
-  - $$c_{i,t} + a_{i,t} = r_{t+1} a_{i-1, t-1} 
+  - $c_{i,t} + a_{i,t} = r_{t+1} a_{i-1, t-1} 
   - \frac{1}{c_{i,t}) = \beta \mathbb{E}_t \frac{r_{t+1}}{c_{i+1, t+1}})
 - Last generation:
-  - $$c_{A,t} = r_{t+1} a_{A-1, t-1}
+  - $c_{A,t} = r_{t+1} a_{A-1, t-1}
 - Firm:
-  - $$r_t = \eta_t \alpha k_{t-1]^{\alpha-1} - \delta_t k_{t-1}$$
-  - $$w_t = \eta_t (\alpha - 1) k_{t-1}^{\alpha}$$
+  - $r_t = \eta_t \alpha k_{t-1]^{\alpha-1} - \delta_t k_{t-1}$
+  - $w_t = \eta_t (\alpha - 1) k_{t-1}^{\alpha}$
 - Market clearing:
-  - $$k_t = sum{i=1}^{A-1} a_{i,t}$$
+  - $k_t = sum{i=1}^{A-1} a_{i,t}$
 
 ## Stochastic processes
-- The model has two exogenous stochastic processes, $$\eta_t$$ and $$\delta
-Productivity $$\eta_t$$ follows a Markov chain
+- The model has two exogenous stochastic processes, $\eta_t$ and $\delta
+Productivity $\eta_t$ follows a Markov chain
 - We need to add a new integration formula to compute the conditional expectation and we need two new options for `sparsegridapproximation()` function. One for the possible state of each process and one for the transition matrices:
  - `STATEeta = [0.95, 1.05]`  
  - `STATEdelta = [0.5, 0.9]`
