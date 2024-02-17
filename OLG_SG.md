@@ -20,7 +20,8 @@ u'(c_{i,t}) = \beta \mathbb{E}_t u'(c_{i+1, t+1}r_{t+1})
 ## Specification
 - $u(c_t) = log(c_t)$
 - $F(k_{t-1}, l_t) = k_{t-1}^\alpha l_t^ {(1-\alpha)}$
-- $l_{1,t} = 1$, $l_{i, t} = 0 $ for $2 \le i \le A$
+- $l_{1,t} = 1$
+- $l_{i, t} = 0$ $for 2 \le i \le A$
 
 ## Calibration
 
@@ -35,7 +36,7 @@ u'(c_{i,t}) = \beta \mathbb{E}_t u'(c_{i+1, t+1}r_{t+1})
 - Last generation:
   - $c_{A,t} = r_{t+1} a_{A-1, t-1}
 - Firm:
-  - $r_t = \eta_t \alpha k_{t-1]^{\alpha-1} - \delta_t k_{t-1}$
+  - $r_t = \eta_t \alpha k_{t-1}^{\alpha-1} - \delta_t k_{t-1}$
   - $w_t = \eta_t (\alpha - 1) k_{t-1}^{\alpha}$
 - Market clearing:
   - $k_t = sum{i=1}^{A-1} a_{i,t}$
