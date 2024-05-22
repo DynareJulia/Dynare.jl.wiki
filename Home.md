@@ -108,6 +108,7 @@ end
     D &= AT * B * (C \otimes C \otimes .... \otimes C)\\
     E &= AB(C \otimes D \otimes ... \otimes D) 
     \end{align*}
+  ```
   - Implements algorithms in \cite{kamenik_solving_2005}
 
 ### GeneralizedSylvesterSolver.jl
@@ -116,7 +117,7 @@ end
 a x + b x (c \otimes c \otimes ... \otimes c) = d
 ```
 by using
-```
+```latex
 (I + c^T \otimes c^T \otimes ... \otimes c^T \otimes b)x = d
 ```
 
@@ -152,5 +153,6 @@ by using
   -  Global sensitivity analysis
   -  Global methods of approximation
   -  Limited rationality
-
+  -  Heterogeneous agent models
+     - See https://www.newyorkfed.org/research/staff_reports/sr1071.html and https://github.com/BASEforHANK/HANK_BusinessCycleAndInequality
 
